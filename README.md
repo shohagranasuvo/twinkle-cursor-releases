@@ -6,7 +6,7 @@
 
 ![Two cats, four dogs, a hamster and a rabbit from Twinkle Cursor](docs/2.1/pets.png)
 
-Animated desktop pet companion for **Windows 10/11 (x64)** and **Ubuntu 26.04 (GNOME 50 on Wayland, x64)**.
+Animated desktop pet companion for **macOS (Apple silicon and Intel)**, **Windows 10/11 (x64)** and **Ubuntu 26.04 (GNOME 50 on Wayland, x64)**.
 
 ## Free Download (v2.1.2)
 
@@ -14,6 +14,8 @@ Download Twinkle Cursor **free** right here:
 
 | Platform | Download | Requirements |
 | --- | --- | --- |
+| macOS | [Twinkle-Cursor-arm64.dmg](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.2/Twinkle-Cursor-arm64.dmg) | Apple silicon · tested on macOS 15 |
+| macOS | [Twinkle-Cursor-x64.dmg](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.2/Twinkle-Cursor-x64.dmg) | Intel · tested on macOS 15 |
 | Windows | [Twinkle-Cursor-Setup-x64.exe](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.2/Twinkle-Cursor-Setup-x64.exe) | Windows 10 or 11, x64 |
 | Ubuntu / Linux | [catcursor-linux-gnome50-amd64.tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.2/catcursor-linux-gnome50-amd64.tar.gz) | Ubuntu 26.04, GNOME 50 on Wayland, x64 |
 
@@ -38,6 +40,14 @@ Download Twinkle Cursor **free** right here:
 3. If Windows SmartScreen appears, click **More info → Run anyway** (the installer is unsigned).
 4. Click **Install**. Opening the same installer again launches the existing app without reinstalling.
 5. Closing the window keeps the pet running in the notification area. To remove it, quit from the tray and uninstall **Twinkle Cursor** from **Settings → Apps**.
+
+### macOS
+
+1. Open **Apple menu → About This Mac**. Choose **arm64** for an Apple chip or **x64** for an Intel processor.
+2. Open the DMG, drag **Twinkle Cursor** into **Applications**, then eject the disk.
+3. Open Twinkle Cursor from Applications. The pet follows the visible system pointer. Use the menu bar icon to reopen the Playground or quit.
+
+These builds have ad hoc signatures and are not notarized by Apple. macOS may block the first launch.
 
 ### Ubuntu 26.04 (GNOME 50 on Wayland, x64)
 
