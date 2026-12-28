@@ -1,30 +1,45 @@
 # Twinkle Cursor
 
+<video src="https://raw.githubusercontent.com/shohagranasuvo/twinkle-cursor-releases/main/twinkle-demo-linkedin.mp4" controls muted autoplay loop playsinline width="100%"></video>
+
+[Watch the demo video (twinkle-demo-linkedin.mp4)](twinkle-demo-linkedin.mp4)
+
 ![Two cats, four dogs, a hamster and a rabbit from Twinkle Cursor](docs/2.1/pets.png)
 
-Animated desktop pet companion for **Windows** and **Ubuntu (GNOME 50 on Wayland)**.
+Animated desktop pet companion for **Windows 10/11 (x64)** and **Ubuntu 26.04 (GNOME 50 on Wayland, x64)**.
 
-Pick a pet and watch it follow your pointer, reach for items as you drag, roll when you scroll, and curl up when you pause — now with a crisp **click-point target dot and tap ripple** so you always see the exact pixel where a click will land.
+## Free Download (v2.1.2)
 
-## Download v2.1.2
+Download Twinkle Cursor **free** right here:
 
 | Platform | Download | Requirements |
 | --- | --- | --- |
 | Windows | [Twinkle-Cursor-Setup-x64.exe](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.2/Twinkle-Cursor-Setup-x64.exe) | Windows 10 or 11, x64 |
-| Linux | [catcursor-linux-gnome50-amd64.tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.2/catcursor-linux-gnome50-amd64.tar.gz) | Ubuntu 26.04, GNOME 50 on Wayland, x64 |
+| Ubuntu / Linux | [catcursor-linux-gnome50-amd64.tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.2/catcursor-linux-gnome50-amd64.tar.gz) | Ubuntu 26.04, GNOME 50 on Wayland, x64 |
 
 [Release notes](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.1.2) · [SHA-256 checksums](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.2/SHA256SUMS)
 
-### Windows
+> **Support Twinkle Cursor:** Want to support development or get the Pro package? **[Pro $4.99 on Gumroad](https://shohagranas.gumroad.com/l/pzfpph)**
+
+## Features
+
+- **8 pets** — two cats, four dogs, a hamster, and a rabbit (shown **one at a time**)
+- **Sound on/off** — toggle sound effects (with volume control)
+- **Yarn ball** — hide or restore the interactive toy independently
+- **Size slider** — resize your pet smoothly
+- **Click-through** — the desktop overlay never blocks clicks to apps underneath
+- **Click-point dot & tap ripple** — clearly see the exact pixel where each click lands
+- **Rich reactions** — walk, run, click, drag, scroll, shake, loading pose, and sleep
+
+### Windows (10/11 x64)
 
 1. Quit any earlier copy from the notification area.
 2. Double-click **Twinkle-Cursor-Setup-x64.exe**. Desktop shortcut and **Start Twinkle Cursor in the notification area when I sign in** are enabled by default so it stays installed and active after a one-time setup.
-3. Click **Install**. Opening the same installer again launches the existing app without reinstalling.
-4. Closing the window keeps the pet running in the notification area. To remove it, quit from the tray and uninstall **Twinkle Cursor** from **Settings → Apps**.
+3. If Windows SmartScreen appears, click **More info → Run anyway** (the installer is unsigned).
+4. Click **Install**. Opening the same installer again launches the existing app without reinstalling.
+5. Closing the window keeps the pet running in the notification area. To remove it, quit from the tray and uninstall **Twinkle Cursor** from **Settings → Apps**.
 
-*(The installer is unsigned, so Windows SmartScreen may show a prompt.)*
-
-### Ubuntu (GNOME 50 on Wayland)
+### Ubuntu 26.04 (GNOME 50 on Wayland, x64)
 
 1. Extract `catcursor-linux-gnome50-amd64.tar.gz`.
 2. Open a terminal in the extracted folder and run:
@@ -47,7 +62,7 @@ To verify, pause, or uninstall:
 
 ![Windows Playground with the orange cat, yarn ball and eleven reaction previews](docs/2.1/playground.png)
 
-Select a pet at the top right. Switch on **Desktop cursor** to use it outside the Playground. **Yarn ball** hides or restores the toy independently. Adjust **Pet size** with the slider.
+Select a pet at the top right. Switch on **Desktop cursor** to use it outside the Playground. **Yarn ball** hides or restores the toy independently. Adjust **Pet size** with the slider and toggle **Sound** on or off.
 
 | Try this | What the pet does |
 | --- | --- |
@@ -71,6 +86,6 @@ Select a pet at the top right. Switch on **Desktop cursor** to use it outside th
 
 <img src="docs/2.1/info.png" width="670" alt="Info panel showing Shohag Rana and profile links">
 
-Developed by **Shohag Rana** · [GitHub](https://github.com/shohagranasuvo) · [LinkedIn](https://www.linkedin.com/in/shohag-rana-suvo-81041528b/)
+Developed by **Shohag Rana** · [GitHub](https://github.com/shohagranasuvo) · [LinkedIn](https://www.linkedin.com/in/shohag-rana-suvo-81041528b/) · [Pro $4.99](https://shohagranas.gumroad.com/l/pzfpph)
 
 *This repository hosts public releases only. Source code is private.*
