@@ -1,8 +1,8 @@
 # Twinkle Cursor
 
-<video src="https://raw.githubusercontent.com/shohagranasuvo/twinkle-cursor-releases/main/twinkle-demo-linkedin.mp4" controls muted autoplay loop playsinline width="100%"></video>
+![Twinkle Cursor demo](twinkle-demo.gif)
 
-[Watch the demo video (twinkle-demo-linkedin.mp4)](twinkle-demo-linkedin.mp4)
+[Watch the full demo video (twinkle-demo-linkedin.mp4)](twinkle-demo-linkedin.mp4)
 
 ![Two cats, four dogs, a hamster and a rabbit from Twinkle Cursor](docs/2.1/pets.png)
 
