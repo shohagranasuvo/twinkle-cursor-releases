@@ -1,5 +1,7 @@
 # Twinkle Cursor
 
+![Two cats, four dogs, a hamster and a rabbit from Twinkle Cursor](docs/2.1/pets.png)
+
 Animated desktop pet companion for **Windows** and **Ubuntu (GNOME 50 on Wayland)**.
 
 Pick a pet and watch it follow your pointer, reach for items as you drag, roll when you scroll, and curl up when you pause — now with a crisp **click-point target dot and tap ripple** so you always see the exact pixel where a click will land.
@@ -41,7 +43,33 @@ To verify, pause, or uninstall:
 ./install.py uninstall
 ```
 
----
+## Meet your pet
+
+![Windows Playground with the orange cat, yarn ball and eleven reaction previews](docs/2.1/playground.png)
+
+Select a pet at the top right. Switch on **Desktop cursor** to use it outside the Playground. **Yarn ball** hides or restores the toy independently. Adjust **Pet size** with the slider.
+
+| Try this | What the pet does |
+| --- | --- |
+| Move slowly, then quickly | Walks, then runs |
+| Left, right or middle click | Raises one or both paws with a crisp click-point dot and tap ripple |
+| Hold and drag, then release | Stretches and lets go |
+| Scroll | Rolls in response |
+| Shake gently or quickly | Plays a species-specific reaction or spins and falls |
+| Open an app or press **L** in Playground | Shows a short loading pose |
+| Leave the pointer still | Sits, rests and falls asleep |
+
+### Gallery
+
+![Black cat in the Linux Playground](docs/playground/black.png)
+![Orange cat in the Linux Playground](docs/playground/orange.png)
+![Rabbit walk controls](docs/playground/rabbit-walk.png)
+![Idle, walk, run, sit and loading frames](docs/playground/strips.png)
+![Sleeping rabbit](docs/playground/rabbit-sleep.png)
+
+## About
+
+<img src="docs/2.1/info.png" width="670" alt="Info panel showing Shohag Rana and profile links">
 
 Developed by **Shohag Rana** · [GitHub](https://github.com/shohagranasuvo) · [LinkedIn](https://www.linkedin.com/in/shohag-rana-suvo-81041528b/)
 
