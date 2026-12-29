@@ -5,6 +5,8 @@
 
 ![Twinkle Cursor demo](twinkle-demo.gif)
 
+**Buy Pro ($4.99): https://shohagranas.gumroad.com/l/pzfpph**
+
 [Watch the full demo video (twinkle-demo-linkedin.mp4)](twinkle-demo-linkedin.mp4)
 
 ![Two cats, four dogs, a hamster and a rabbit from Twinkle Cursor](docs/2.1/pets.png)
