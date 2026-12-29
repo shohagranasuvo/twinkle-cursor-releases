@@ -26,7 +26,7 @@ Free and Pro use the same installer. No key is needed to start.
 | Windows 10 or 11, x64 | [Windows setup EXE](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/Twinkle-Cursor-Setup-x64.exe) |
 | Mac with Apple silicon | [Apple silicon DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/Twinkle-Cursor-arm64.dmg) |
 | Mac with Intel processor | [Intel DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/Twinkle-Cursor-x64.dmg) |
-| Ubuntu 26.04 x64, GNOME 50 on Wayland | [Ubuntu tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/Twinkle-native-gnome50-amd64.tar.gz) |
+| Ubuntu 26.04 x64, GNOME 50 on Wayland | [Ubuntu .deb (recommended)](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/twinkle-cursor_2.2.0-1_amd64.deb) · [tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/Twinkle-native-gnome50-amd64.tar.gz) |
 
 [Release notes](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.2.0) · [SHA-256 checksums](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/SHA256SUMS)
 
@@ -38,7 +38,11 @@ Free and Pro use the same installer. No key is needed to start.
 
 **macOS** — Open the DMG and drag Twinkle Cursor to Applications. Eject the disk, then open the app. Use the menu bar icon to reopen the Playground or quit. Both builds use ad hoc signatures. Gatekeeper may block them because Apple has not notarized them.
 
-**Ubuntu** — Install libsdl2-2.0-0, desktop-file-utils and python3-gi. Extract the archive, open a terminal in the extracted folder and run `./install.py setup`. Sign out and back in once. Open **Cat Cursor Playground (Linux)** in Applications. From the same folder, run `./install.py verify` to check the installation or `./install.py uninstall` to remove it.
+**Ubuntu .deb (recommended)** — Open the downloaded file with App Center and click **Install**. Open **Twinkle Cursor** from Applications. If prompted, sign out and back in once to load the desktop pet. When switching from the tar.gz version, close the previous Playground first. The new launcher backs up the managed installation and keeps your preferences.
+
+You can also install from the folder containing the download with `sudo apt install ./twinkle-cursor_2.2.0-1_amd64.deb`. Remove it through App Center or with `sudo apt remove twinkle-cursor`.
+
+**Ubuntu tar.gz (per-user alternative)** — Install libsdl2-2.0-0, desktop-file-utils and python3-gi. Extract the archive, open a terminal in the extracted folder and run `./install.py setup`. Sign out and back in once. Open **Cat Cursor Playground (Linux)** in Applications. From the same folder, run `./install.py verify` to check the installation or `./install.py uninstall` to remove it.
 
 ## Activate or remove Pro
 
