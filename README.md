@@ -8,7 +8,8 @@ A little desktop pet that follows your pointer, rolls when you scroll and curls 
 
 | Feature | Free | Pro |
 | --- | --- | --- |
-| Pets | Black cat | All 8 pets |
+| Desktop pet | Black cat | All 8 pets |
+| Animated previews | All 7 Pro pets | Select any pet directly |
 | Sound effects | Off | On/off and volume controls |
 | Pet size | 100% | Adjustable from 40% to 160% |
 | Yarn ball | On/off | On/off |
@@ -17,20 +18,18 @@ A little desktop pet that follows your pointer, rolls when you scroll and curls 
 
 **[Buy Pro ($4.99)](https://shohagranas.gumroad.com/l/pzfpph)** · One-time purchase
 
-## Download 2.2.1
-
-The cursor dot now follows movement during gentle and vigorous shakes, even while your pet is spinning.
+## Download 2.2.2
 
 Free and Pro use the same installer. No key is needed to start.
 
 | Platform | Download |
 | --- | --- |
-| Windows 10 or 11, x64 | [Windows setup EXE](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.1/Twinkle-Cursor-Setup-x64.exe) |
-| Mac with Apple silicon | [Apple silicon DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.1/Twinkle-Cursor-arm64.dmg) |
-| Mac with Intel processor | [Intel DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.1/Twinkle-Cursor-x64.dmg) |
-| Ubuntu 26.04 x64, GNOME 50 on Wayland | [Ubuntu .deb (recommended)](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.1/twinkle-cursor_2.2.1-1_amd64.deb) · [tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.1/Twinkle-native-gnome50-amd64.tar.gz) |
+| Windows 10 or 11, x64 | [Windows setup EXE](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.2/Twinkle-Cursor-Setup-x64.exe) |
+| Mac with Apple silicon | [Apple silicon DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.2/Twinkle-Cursor-arm64.dmg) |
+| Mac with Intel processor | [Intel DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.2/Twinkle-Cursor-x64.dmg) |
+| Ubuntu 26.04 x64, GNOME 50 on Wayland | [Ubuntu .deb (recommended)](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.2/twinkle-cursor_2.2.2-1_amd64.deb) · [tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.2/Twinkle-native-gnome50-amd64.tar.gz) |
 
-[Release notes](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.2.1) · [SHA-256 checksums](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.1/SHA256SUMS)
+[Release notes](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.2.2) · [SHA-256 checksums](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.2/SHA256SUMS)
 
 ## Installation
 
@@ -42,7 +41,7 @@ Free and Pro use the same installer. No key is needed to start.
 
 **Ubuntu .deb (recommended)** — Open the downloaded file with App Center and click **Install**. Open **Twinkle Cursor** from Applications. If prompted, sign out and back in once to load the desktop pet. When switching from the tar.gz version, close the previous Playground first. The new launcher backs up the managed installation and keeps your preferences.
 
-You can also install from the folder containing the download with `sudo apt install ./twinkle-cursor_2.2.1-1_amd64.deb`. Remove it through App Center or with `sudo apt remove twinkle-cursor`.
+You can also install from the folder containing the download with `sudo apt install ./twinkle-cursor_2.2.2-1_amd64.deb`. Remove it through App Center or with `sudo apt remove twinkle-cursor`.
 
 **Ubuntu tar.gz (per-user alternative)** — Install libsdl2-2.0-0, desktop-file-utils and python3-gi. Extract the archive, open a terminal in the extracted folder and run `./install.py setup`. Sign out and back in once. Open **Cat Cursor Playground (Linux)** in Applications. From the same folder, run `./install.py verify` to check the installation or `./install.py uninstall` to remove it.
 
@@ -53,6 +52,14 @@ You can also install from the folder containing the download with `sudo apt inst
 3. After verification, select any pet. To return to Free, select **Pro unlocked ✓ → Remove license**.
 
 First activation requires internet. The app saves the verified key locally across restarts and updates. It sends the key to Gumroad to check the license. A connection failure keeps a previously verified license active. A confirmed invalid, refunded or charged-back license returns to Free.
+
+New and renewed licenses use a device identifier to protect the local license file. The identifier stays on your computer. If you move to a new device, enter your Gumroad key there.
+
+## Preview Pro pets
+
+Click any locked pet to watch its animation. Use **Prev** and **Next** or the arrow keys to browse all seven Pro pets. Press **Esc** or choose **Later** to close the preview. Your black cat stays on the desktop.
+
+![Rabbit preview in the Free edition](docs/2.2/preview.png)
 
 ![The eight pets](docs/2.1/pets.png)
 
