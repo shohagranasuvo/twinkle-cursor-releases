@@ -17,18 +17,20 @@ A little desktop pet that follows your pointer, rolls when you scroll and curls 
 
 **[Buy Pro ($4.99)](https://shohagranas.gumroad.com/l/pzfpph)** · One-time purchase
 
-## Download 2.2.0
+## Download 2.2.1
+
+The cursor dot now follows movement during gentle and vigorous shakes, even while your pet is spinning.
 
 Free and Pro use the same installer. No key is needed to start.
 
 | Platform | Download |
 | --- | --- |
-| Windows 10 or 11, x64 | [Windows setup EXE](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/Twinkle-Cursor-Setup-x64.exe) |
-| Mac with Apple silicon | [Apple silicon DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/Twinkle-Cursor-arm64.dmg) |
-| Mac with Intel processor | [Intel DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/Twinkle-Cursor-x64.dmg) |
-| Ubuntu 26.04 x64, GNOME 50 on Wayland | [Ubuntu .deb (recommended)](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/twinkle-cursor_2.2.0-1_amd64.deb) · [tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/Twinkle-native-gnome50-amd64.tar.gz) |
+| Windows 10 or 11, x64 | [Windows setup EXE](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.1/Twinkle-Cursor-Setup-x64.exe) |
+| Mac with Apple silicon | [Apple silicon DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.1/Twinkle-Cursor-arm64.dmg) |
+| Mac with Intel processor | [Intel DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.1/Twinkle-Cursor-x64.dmg) |
+| Ubuntu 26.04 x64, GNOME 50 on Wayland | [Ubuntu .deb (recommended)](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.1/twinkle-cursor_2.2.1-1_amd64.deb) · [tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.1/Twinkle-native-gnome50-amd64.tar.gz) |
 
-[Release notes](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.2.0) · [SHA-256 checksums](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/SHA256SUMS)
+[Release notes](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.2.1) · [SHA-256 checksums](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.1/SHA256SUMS)
 
 ## Installation
 
@@ -40,7 +42,7 @@ Free and Pro use the same installer. No key is needed to start.
 
 **Ubuntu .deb (recommended)** — Open the downloaded file with App Center and click **Install**. Open **Twinkle Cursor** from Applications. If prompted, sign out and back in once to load the desktop pet. When switching from the tar.gz version, close the previous Playground first. The new launcher backs up the managed installation and keeps your preferences.
 
-You can also install from the folder containing the download with `sudo apt install ./twinkle-cursor_2.2.0-1_amd64.deb`. Remove it through App Center or with `sudo apt remove twinkle-cursor`.
+You can also install from the folder containing the download with `sudo apt install ./twinkle-cursor_2.2.1-1_amd64.deb`. Remove it through App Center or with `sudo apt remove twinkle-cursor`.
 
 **Ubuntu tar.gz (per-user alternative)** — Install libsdl2-2.0-0, desktop-file-utils and python3-gi. Extract the archive, open a terminal in the extracted folder and run `./install.py setup`. Sign out and back in once. Open **Cat Cursor Playground (Linux)** in Applications. From the same folder, run `./install.py verify` to check the installation or `./install.py uninstall` to remove it.
 
