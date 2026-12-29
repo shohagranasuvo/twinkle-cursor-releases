@@ -18,18 +18,20 @@ A little desktop pet that follows your pointer, rolls when you scroll and curls 
 
 **[Buy Pro ($4.99)](https://shohagranas.gumroad.com/l/pzfpph)** · One-time purchase
 
-## Download 2.2.2
+## Download 2.2.3
+
+During a shake or other pet reaction, a small translucent dot shows where you’re pointing. It disappears about 100 ms after you stop moving, or as soon as the reaction ends. Ordinary movement has no ring. Click ripples and the yarn ball still work as before.
 
 Free and Pro use the same installer. No key is needed to start.
 
 | Platform | Download |
 | --- | --- |
-| Windows 10 or 11, x64 | [Windows setup EXE](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.2/Twinkle-Cursor-Setup-x64.exe) |
-| Mac with Apple silicon | [Apple silicon DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.2/Twinkle-Cursor-arm64.dmg) |
-| Mac with Intel processor | [Intel DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.2/Twinkle-Cursor-x64.dmg) |
-| Ubuntu 26.04 x64, GNOME 50 on Wayland | [Ubuntu .deb (recommended)](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.2/twinkle-cursor_2.2.2-1_amd64.deb) · [tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.2/Twinkle-native-gnome50-amd64.tar.gz) |
+| Windows 10 or 11, x64 | [Windows setup EXE](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.3/Twinkle-Cursor-Setup-x64.exe) |
+| Mac with Apple silicon | [Apple silicon DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.3/Twinkle-Cursor-arm64.dmg) |
+| Mac with Intel processor | [Intel DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.3/Twinkle-Cursor-x64.dmg) |
+| Ubuntu 26.04 x64, GNOME 50 on Wayland | [Ubuntu .deb (recommended)](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.3/twinkle-cursor_2.2.3-1_amd64.deb) · [tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.3/Twinkle-native-gnome50-amd64.tar.gz) |
 
-[Release notes](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.2.2) · [SHA-256 checksums](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.2/SHA256SUMS)
+[Release notes](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.2.3) · [SHA-256 checksums](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.3/SHA256SUMS)
 
 ## Installation
 
@@ -41,7 +43,7 @@ Free and Pro use the same installer. No key is needed to start.
 
 **Ubuntu .deb (recommended)** — Open the downloaded file with App Center and click **Install**. Open **Twinkle Cursor** from Applications. If prompted, sign out and back in once to load the desktop pet. When switching from the tar.gz version, close the previous Playground first. The new launcher backs up the managed installation and keeps your preferences.
 
-You can also install from the folder containing the download with `sudo apt install ./twinkle-cursor_2.2.2-1_amd64.deb`. Remove it through App Center or with `sudo apt remove twinkle-cursor`.
+You can also install from the folder containing the download with `sudo apt install ./twinkle-cursor_2.2.3-1_amd64.deb`. Remove it through App Center or with `sudo apt remove twinkle-cursor`.
 
 **Ubuntu tar.gz (per-user alternative)** — Install libsdl2-2.0-0, desktop-file-utils and python3-gi. Extract the archive, open a terminal in the extracted folder and run `./install.py setup`. Sign out and back in once. Open **Cat Cursor Playground (Linux)** in Applications. From the same folder, run `./install.py verify` to check the installation or `./install.py uninstall` to remove it.
 
@@ -68,7 +70,7 @@ Click any locked pet to watch its animation. Use **Prev** and **Next** or the ar
 | Try this | What the pet does |
 | --- | --- |
 | Move slowly, then quickly | Walks, then runs |
-| Left, right or middle click | Raises one or both paws with a crisp click-point dot and tap ripple |
+| Left, right or middle click | Raises one or both paws with a brief tap ripple |
 | Hold and drag, then release | Stretches and lets go |
 | Scroll | Rolls in response |
 | Shake gently or quickly | Plays a species-specific reaction or spins and falls |
