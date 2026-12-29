@@ -13,7 +13,7 @@
 
 Animated desktop pet companion for **macOS (Apple silicon and Intel)**, **Windows 10/11 (x64)** and **Ubuntu 26.04 (GNOME 50 on Wayland, x64)**.
 
-## Free Download (v2.1.2)
+## Free Download (v2.1.3)
 
 Download Twinkle Cursor **free** right here:
 
@@ -21,10 +21,10 @@ Download Twinkle Cursor **free** right here:
 | --- | --- | --- |
 | macOS | [Twinkle-Cursor-arm64.dmg](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.2/Twinkle-Cursor-arm64.dmg) | Apple silicon · tested on macOS 15 |
 | macOS | [Twinkle-Cursor-x64.dmg](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.2/Twinkle-Cursor-x64.dmg) | Intel · tested on macOS 15 |
-| Windows | [Twinkle-Cursor-Setup-x64.exe](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.2/Twinkle-Cursor-Setup-x64.exe) | Windows 10 or 11, x64 |
-| Ubuntu / Linux | [catcursor-linux-gnome50-amd64.tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.2/catcursor-linux-gnome50-amd64.tar.gz) | Ubuntu 26.04, GNOME 50 on Wayland, x64 |
+| Windows | [Twinkle-Cursor-Setup-x64.exe](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.3/Twinkle-Cursor-Setup-x64.exe) | Windows 10 or 11, x64 |
+| Ubuntu / Linux | [catcursor-linux-gnome50-amd64.tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.3/catcursor-linux-gnome50-amd64.tar.gz) | Ubuntu 26.04, GNOME 50 on Wayland, x64 |
 
-[Release notes](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.1.2) · [SHA-256 checksums](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.2/SHA256SUMS)
+[Release notes](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.1.3) · [SHA-256 checksums](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.3/SHA256SUMS)
 
 > **Support Twinkle Cursor:** Want to support development or get the Pro package? **[Pro $4.99 on Gumroad](https://shohagranas.gumroad.com/l/pzfpph)**
 
