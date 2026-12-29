@@ -1,5 +1,8 @@
 # Twinkle Cursor
 
+![Twinkle Cursor promo](twinkle-promo.gif)
+
+
 ![Twinkle Cursor demo](twinkle-demo.gif)
 
 [Watch the full demo video (twinkle-demo-linkedin.mp4)](twinkle-demo-linkedin.mp4)
