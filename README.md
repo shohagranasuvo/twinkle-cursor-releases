@@ -1,83 +1,56 @@
 # Twinkle Cursor
 
-![Twinkle Cursor promo](twinkle-promo.gif)
+![Twinkle Cursor pet reactions](twinkle-promo.gif)
 
+A little desktop pet that follows your pointer, rolls when you scroll and curls up when you take a break.
 
-![Twinkle Cursor demo](twinkle-demo.gif)
+## Free vs Pro
 
-**Buy Pro ($4.99): https://shohagranas.gumroad.com/l/pzfpph**
-
-[Watch the full demo video (twinkle-demo-linkedin.mp4)](twinkle-demo-linkedin.mp4)
-
-![Two cats, four dogs, a hamster and a rabbit from Twinkle Cursor](docs/2.1/pets.png)
-
-Animated desktop pet companion for **macOS (Apple silicon and Intel)**, **Windows 10/11 (x64)** and **Ubuntu 26.04 (GNOME 50 on Wayland, x64)**.
-
-## Free Download (v2.1.3)
-
-Download Twinkle Cursor **free** right here:
-
-| Platform | Download | Requirements |
+| Feature | Free | Pro |
 | --- | --- | --- |
-| macOS | [Twinkle-Cursor-arm64.dmg](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.2/Twinkle-Cursor-arm64.dmg) | Apple silicon · tested on macOS 15 |
-| macOS | [Twinkle-Cursor-x64.dmg](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.2/Twinkle-Cursor-x64.dmg) | Intel · tested on macOS 15 |
-| Windows | [Twinkle-Cursor-Setup-x64.exe](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.3/Twinkle-Cursor-Setup-x64.exe) | Windows 10 or 11, x64 |
-| Ubuntu / Linux | [catcursor-linux-gnome50-amd64.tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.3/catcursor-linux-gnome50-amd64.tar.gz) | Ubuntu 26.04, GNOME 50 on Wayland, x64 |
+| Pets | Black cat | All 8 pets |
+| Sound effects | Off | On/off and volume controls |
+| Pet size | 100% | Adjustable from 40% to 160% |
+| Yarn ball | On/off | On/off |
+| Movement, clicks, scrolling, dragging and sleep | Included | Included |
+| Price | Free | $4.99 once |
 
-[Release notes](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.1.3) · [SHA-256 checksums](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.1.3/SHA256SUMS)
+**[Buy Pro ($4.99)](https://shohagranas.gumroad.com/l/pzfpph)** · One-time purchase
 
-> **Support Twinkle Cursor:** Want to support development or get the Pro package? **[Pro $4.99 on Gumroad](https://shohagranas.gumroad.com/l/pzfpph)**
+## Download 2.2.0
 
-## Features
+Free and Pro use the same installer. No key is needed to start.
 
-- **8 pets** — two cats, four dogs, a hamster, and a rabbit (shown **one at a time**)
-- **Sound on/off** — toggle sound effects (with volume control)
-- **Yarn ball** — hide or restore the interactive toy independently
-- **Size slider** — resize your pet smoothly
-- **Click-through** — the desktop overlay never blocks clicks to apps underneath
-- **Click-point dot & tap ripple** — clearly see the exact pixel where each click lands
-- **Rich reactions** — walk, run, click, drag, scroll, shake, loading pose, and sleep
+| Platform | Download |
+| --- | --- |
+| Windows 10 or 11, x64 | [Windows setup EXE](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/Twinkle-Cursor-Setup-x64.exe) |
+| Mac with Apple silicon | [Apple silicon DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/Twinkle-Cursor-arm64.dmg) |
+| Mac with Intel processor | [Intel DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/Twinkle-Cursor-x64.dmg) |
+| Ubuntu 26.04 x64, GNOME 50 on Wayland | [Ubuntu tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/Twinkle-native-gnome50-amd64.tar.gz) |
 
-### Windows (10/11 x64)
+[Release notes](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.2.0) · [SHA-256 checksums](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.0/SHA256SUMS)
 
-1. Quit any earlier copy from the notification area.
-2. Double-click **Twinkle-Cursor-Setup-x64.exe**. Desktop shortcut and **Start Twinkle Cursor in the notification area when I sign in** are enabled by default so it stays installed and active after a one-time setup.
-3. If Windows SmartScreen appears, click **More info → Run anyway** (the installer is unsigned).
-4. Click **Install**. Opening the same installer again launches the existing app without reinstalling.
-5. Closing the window keeps the pet running in the notification area. To remove it, quit from the tray and uninstall **Twinkle Cursor** from **Settings → Apps**.
+## Installation
 
-### macOS
+**Upgrading?** Quit the previous version before installing. Your preferences stay saved. Without a license, Twinkle Cursor starts on Free with the black cat, sound off and size at 100%. Activating Pro restores your saved choices.
 
-1. Open **Apple menu → About This Mac**. Choose **arm64** for an Apple chip or **x64** for an Intel processor.
-2. Open the DMG, drag **Twinkle Cursor** into **Applications**, then eject the disk.
-3. Open Twinkle Cursor from Applications. The pet follows the visible system pointer. Use the menu bar icon to reopen the Playground or quit.
+**Windows** — Run the setup EXE. Choose whether to create a desktop shortcut and start at sign-in. Closing the Playground keeps your pet in the notification area. Use the tray to quit. The installer is unsigned and requires the Microsoft Visual C++ x64 runtime.
 
-These builds have ad hoc signatures and are not notarized by Apple. macOS may block the first launch.
+**macOS** — Open the DMG and drag Twinkle Cursor to Applications. Eject the disk, then open the app. Use the menu bar icon to reopen the Playground or quit. Both builds use ad hoc signatures. Gatekeeper may block them because Apple has not notarized them.
 
-### Ubuntu 26.04 (GNOME 50 on Wayland, x64)
+**Ubuntu** — Install libsdl2-2.0-0, desktop-file-utils and python3-gi. Extract the archive, open a terminal in the extracted folder and run `./install.py setup`. Sign out and back in once. Open **Cat Cursor Playground (Linux)** in Applications. From the same folder, run `./install.py verify` to check the installation or `./install.py uninstall` to remove it.
 
-1. Extract `catcursor-linux-gnome50-amd64.tar.gz`.
-2. Open a terminal in the extracted folder and run:
+## Activate or remove Pro
 
-   ```sh
-   ./install.py setup
-   ```
+1. [Buy Pro for $4.99](https://shohagranas.gumroad.com/l/pzfpph) and copy the license key from your Gumroad receipt.
+2. In Playground, choose **Unlock Pro → Enter license key**. Paste the key and select **Activate Pro**.
+3. After verification, select any pet. To return to Free, select **Pro unlocked ✓ → Remove license**.
 
-3. After a first install or extension update, sign out and back in once. The desktop pet starts automatically at login. Open **Cat Cursor Playground (Linux)** from Applications to change pets or settings.
+First activation requires internet. The app saves the verified key locally across restarts and updates. It sends the key to Gumroad to check the license. A connection failure keeps a previously verified license active. A confirmed invalid, refunded or charged-back license returns to Free.
 
-To verify, pause, or uninstall:
+![The eight pets](docs/2.1/pets.png)
 
-```sh
-./install.py verify
-./install.py disable   # or enable
-./install.py uninstall
-```
-
-## Meet your pet
-
-![Windows Playground with the orange cat, yarn ball and eleven reaction previews](docs/2.1/playground.png)
-
-Select a pet at the top right. Switch on **Desktop cursor** to use it outside the Playground. **Yarn ball** hides or restores the toy independently. Adjust **Pet size** with the slider and toggle **Sound** on or off.
+[Watch the demo](twinkle-demo-linkedin.mp4)
 
 | Try this | What the pet does |
 | --- | --- |
@@ -89,18 +62,6 @@ Select a pet at the top right. Switch on **Desktop cursor** to use it outside th
 | Open an app or press **L** in Playground | Shows a short loading pose |
 | Leave the pointer still | Sits, rests and falls asleep |
 
-### Gallery
+Developed by **Shohag Rana** · [GitHub](https://github.com/shohagranasuvo) · [LinkedIn](https://www.linkedin.com/in/shohag-rana-suvo-81041528b/)
 
-![Black cat in the Linux Playground](docs/playground/black.png)
-![Orange cat in the Linux Playground](docs/playground/orange.png)
-![Rabbit walk controls](docs/playground/rabbit-walk.png)
-![Idle, walk, run, sit and loading frames](docs/playground/strips.png)
-![Sleeping rabbit](docs/playground/rabbit-sleep.png)
-
-## About
-
-<img src="docs/2.1/info.png" width="670" alt="Info panel showing Shohag Rana and profile links">
-
-Developed by **Shohag Rana** · [GitHub](https://github.com/shohagranasuvo) · [LinkedIn](https://www.linkedin.com/in/shohag-rana-suvo-81041528b/) · [Pro $4.99](https://shohagranas.gumroad.com/l/pzfpph)
-
-*This repository hosts public releases only. Source code is private.*
+This repository hosts public releases only. Source code is private.
