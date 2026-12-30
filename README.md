@@ -35,6 +35,12 @@ Free and Pro use the same installer. No key is needed to start.
 
 [Release notes](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.2.5) · [SHA-256 checksums](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.5/SHA256SUMS)
 
+### Update reminders
+
+Install 2.2.5 manually once to start receiving reminders for future releases. Twinkle checks the public GitHub Latest release in the background up to once a day after a successful check. It retries later if offline. Drafts, pre-releases and individual commits do not trigger updates.
+
+When a newer version is available, choose **View release** in Playground to open GitHub or **Later** to hide the banner for this session. Desktop notifications depend on your OS settings. Twinkle never downloads or installs updates automatically. The version check does not send your license or device identifier.
+
 ## Installation
 
 **Upgrading?** Quit the previous version before installing. Your preferences stay saved. Without a license, Twinkle Cursor starts on Free with the black cat, sound off and your saved size. Activating Pro restores your saved choices.
