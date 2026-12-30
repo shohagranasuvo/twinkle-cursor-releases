@@ -18,7 +18,7 @@ A little desktop pet that follows your pointer, rolls when you scroll and curls 
 
 **[Buy Pro ($4.99)](https://shohagranas.gumroad.com/l/pzfpph)** · One-time purchase
 
-## Download 2.2.3
+## Download 2.2.4
 
 During a shake or other pet reaction, a small translucent dot shows where you’re pointing. It disappears about 100 ms after you stop moving, or as soon as the reaction ends. Ordinary movement has no ring. Click ripples and the yarn ball still work as before.
 
@@ -26,24 +26,28 @@ Free and Pro use the same installer. No key is needed to start.
 
 | Platform | Download |
 | --- | --- |
-| Windows 10 or 11, x64 | [Windows setup EXE](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.3/Twinkle-Cursor-Setup-x64.exe) |
-| Mac with Apple silicon | [Apple silicon DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.3/Twinkle-Cursor-arm64.dmg) |
-| Mac with Intel processor | [Intel DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.3/Twinkle-Cursor-x64.dmg) |
-| Ubuntu 26.04 x64, GNOME 50 on Wayland | [Ubuntu .deb (recommended)](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.3/twinkle-cursor_2.2.3-1_amd64.deb) · [tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.3/Twinkle-native-gnome50-amd64.tar.gz) |
+| Windows 10 or 11, x64 | [Windows setup EXE](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.4/Twinkle-Cursor-Setup-x64.exe) |
+| Mac with Apple silicon | [Apple silicon DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.4/Twinkle-Cursor-arm64.dmg) |
+| Mac with Intel processor | [Intel DMG](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.4/Twinkle-Cursor-x64.dmg) |
+| Ubuntu 26.04 x64, GNOME 50 on Wayland | [Ubuntu .deb (recommended)](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.4/twinkle-cursor_2.2.4-1_amd64.deb) · [tar.gz](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.4/Twinkle-native-gnome50-amd64.tar.gz) |
 
-[Release notes](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.2.3) · [SHA-256 checksums](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.3/SHA256SUMS)
+[Release notes](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.2.4) · [SHA-256 checksums](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/download/v2.2.4/SHA256SUMS)
 
 ## Installation
 
 **Upgrading?** Quit the previous version before installing. Your preferences stay saved. Without a license, Twinkle Cursor starts on Free with the black cat, sound off and size at 100%. Activating Pro restores your saved choices.
 
-**Windows** — Run the setup EXE. Choose whether to create a desktop shortcut and start at sign-in. Closing the Playground keeps your pet in the notification area. Use the tray to quit. The installer is unsigned and requires the Microsoft Visual C++ x64 runtime.
+**Windows** — Windows Setup now asks the running Twinkle Cursor tray app to quit before replacing the Playground and cursor helper. If either file remains locked, Setup stops before copying the update.
 
-**macOS** — Open the DMG and drag Twinkle Cursor to Applications. Eject the disk, then open the app. Use the menu bar icon to reopen the Playground or quit. Both builds use ad hoc signatures. Gatekeeper may block them because Apple has not notarized them.
+If the old installer shows **DeleteFile failed, code 5**, cancel it. Right-click Twinkle Cursor in the notification area, choose **Quit**, then run the new 2.2.4 installer. Closing the Playground window alone leaves the tray app running. Avoid **Skip this file**.
+
+Run the setup EXE. Choose whether to create a desktop shortcut and start at sign-in. Closing the Playground keeps your pet in the notification area. Use the tray to quit. The installer is unsigned and requires the Microsoft Visual C++ x64 runtime.
+
+**macOS** — Quit Twinkle Cursor from the menu bar before upgrading. Open the DMG and drag Twinkle Cursor to Applications. Eject the disk, then open the app. Use the menu bar icon to reopen the Playground or quit. Both builds use ad hoc signatures. Gatekeeper may block them because Apple has not notarized them.
 
 **Ubuntu .deb (recommended)** — Open the downloaded file with App Center and click **Install**. Open **Twinkle Cursor** from Applications. If prompted, sign out and back in once to load the desktop pet. When switching from the tar.gz version, close the previous Playground first. The new launcher backs up the managed installation and keeps your preferences.
 
-You can also install from the folder containing the download with `sudo apt install ./twinkle-cursor_2.2.3-1_amd64.deb`. Remove it through App Center or with `sudo apt remove twinkle-cursor`.
+You can also install from the folder containing the download with `sudo apt install ./twinkle-cursor_2.2.4-1_amd64.deb`. Remove it through App Center or with `sudo apt remove twinkle-cursor`.
 
 **Ubuntu tar.gz (per-user alternative)** — Install libsdl2-2.0-0, desktop-file-utils and python3-gi. Extract the archive, open a terminal in the extracted folder and run `./install.py setup`. Sign out and back in once. Open **Cat Cursor Playground (Linux)** in Applications. From the same folder, run `./install.py verify` to check the installation or `./install.py uninstall` to remove it.
 
